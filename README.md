@@ -2,6 +2,9 @@
 
 RAGOps is an MVP for operating and evaluating Retrieval-Augmented Generation (RAG) pipelines. It captures traces from RAG runs, stores them, scores them with an evaluation engine, and shows the results in a dashboard.
 
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/be0239ee-c520-4f2a-aecd-7e288b36934e" />
+
+
 ## Features
 
 - **Python SDK & tracing** – log queries, retrieved chunks, prompts, responses, and latency
