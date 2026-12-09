@@ -18,8 +18,8 @@
 
 ### 01 – Python SDK & tracing (Days 1–3)
 - [x] Define the SDK surface for logging RAG runs (query, retrieved chunks, prompt, response, latency)
-- [ ] Implement tracing decorators/context managers
-- [ ] Write unit tests for the trace capture
+- [x] Implement tracing decorators/context managers
+- [x] Write unit tests for the trace capture
 
 ### 02 – FastAPI backend (Days 4–6)
 - [ ] Expose ingestion endpoint for trace data
